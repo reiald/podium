@@ -2,7 +2,7 @@
 
 # Podium: a Stage Manager alternative for macOS
 
-Podium is a free, open-source menu bar app that replaces Apple's Stage Manager. Put the strip of recent windows on the **left or the right** of your screen, minimize windows to the strip instead of the Dock, and change how the strip looks. It needs no SIP changes and never moves your Dock.
+Podium is a free, source-available menu bar app that replaces Apple's Stage Manager. Put the strip of recent windows on the **left or the right** of your screen, minimize windows to the strip instead of the Dock, and change how the strip looks. It needs no SIP changes and never moves your Dock.
 
 Podium is not affiliated with or endorsed by Apple. "Stage Manager" is a trademark of Apple Inc.
 
@@ -121,4 +121,6 @@ Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## License
 
-[MIT](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Podium is released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms for everyone except Anthropic, PBC and its affiliates. It is source-available, not OSI open source, because it restricts a named party. Versions published before this change remain available under the MIT License.
