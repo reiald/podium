@@ -45,4 +45,4 @@ Put new decisions in `PodiumCore` where they can be tested, and keep the app lay
 
 Keep each pull request to one change, include the tests, and describe what you saw on screen. Mention your macOS version if the change depends on it.
 
-By contributing you agree that your work is released under the [MIT license](LICENSE).
+By contributing you agree that your work is released under the [MITNC-1.0 license](LICENSE).
